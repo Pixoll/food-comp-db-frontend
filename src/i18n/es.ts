@@ -311,7 +311,7 @@ export const es = {
       references: "Referencias",
     },
     code: "Código",
-    codeHint: "Hasta 8 caracteres alfanuméricos, por ejemplo CLE02 o CLA0001B.",
+    codeHint: "Hasta 8 caracteres alfanuméricos, por ejemplo CLB01 o CLD0104.",
     codeRequired: "Ingresa el código.",
     codeInvalid: "El código debe tener de 1 a 8 caracteres alfanuméricos.",
     codeTaken: "Ya existe un alimento con ese código.",

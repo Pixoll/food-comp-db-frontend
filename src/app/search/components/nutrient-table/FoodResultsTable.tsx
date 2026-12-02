@@ -46,8 +46,10 @@ export default function FoodResultsTable({ result, name, onNameChange }: FoodRes
     const sorted = useMemo(() => {
         const value = (food: BaseFood): string => {
             switch (sort.key) {
-                case "code":
-                    return food.code;
+                case "code": {
+                    const correlative = /\d+$/.exec(food.code)?.[0];
+                    return correlative ? correlative.padStart(10, "0") : food.code;
+                }
                 case "name":
                     return foodDisplayName(food, "~").toLowerCase();
                 case "scientificName":
