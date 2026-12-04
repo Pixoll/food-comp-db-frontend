@@ -477,7 +477,7 @@ export const en = {
       others: "OTROS",
     },
     issue: {
-      invalid_code: (value?: string) => `Invalid code "${value}": it must have 1 to 8 letters or numbers.`,
+      invalid_code: (value?: string) => `Invalid code "${value}": it must match the format CL + group + 0 + correlative (e.g. CLB01).`,
       duplicate_code: () => "The code repeats in the file; only the first row is used.",
       missing_group: () => "The group is missing (COD_GRUPO).",
       unknown_group: (value?: string) => `The group "${value}" doesn't exist.`,
